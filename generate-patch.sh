@@ -1,7 +1,7 @@
 #!/bin/bash
 
-KERNEL=6.12.112
-BRANCH=v25.12.6
+KERNEL=6.12.122
+BRANCH=v25.12.7
 
 rm -rf linux*
 rm -rf openwrt
